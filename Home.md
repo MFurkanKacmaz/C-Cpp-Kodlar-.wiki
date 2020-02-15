@@ -14,6 +14,7 @@ Welcome to the C-C-Kodlar- wiki!
 using namespace std;
 
 void duzUcgen(){
+
 	int boyut, sayac=0, j=3;
 	for(int k=0;k<3;k++){//3 defa geçersiz boyut birimi almak için kuruldu.
 		if(sayac == 0){
@@ -53,6 +54,7 @@ void duzUcgen(){
 
 
 void tersUcgen(){
+
 	int boyut, sayac=0, j=3, k=0, i=3;
 	
 	while(k<3){//3 defa geçersiz boyut girmek için döngü oluşturdum.
